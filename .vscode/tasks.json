@@ -1,0 +1,20 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Preview page with hot reload",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"exec",
+				"live-server",
+				".",
+				"--port=4173",
+				"--host=0.0.0.0",
+				"--no-browser"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

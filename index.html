@@ -1,0 +1,121 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1" />
+        <style>
+            body {
+                display: flex;
+                flex-direction: column;
+                padding: 0;
+                margin: 0;
+                overflow: auto;
+            }
+            section {
+                display: flex;
+            }
+            .spread {
+                min-width: fit-content;
+                flex-direction: row;
+                background: url("./ballroom.jpg" ) center / cover no-repeat;
+            }
+            .page {
+                height: 100vh;
+                flex: 1 0 47vh;
+                flex-direction: column;
+                outline: 1px dashed black;
+                align-items: safe center;
+                padding: .75rem;
+                box-sizing: border-box;
+            }
+            .card {
+                display: block;
+                margin: .75rem;
+                padding: 0.5em 0.75em;
+                color: lightgoldenrodyellow;
+                background: oklch(0% 0.05 300 / 0.75);
+                border: 1px solid goldenrod;
+                border-radius: .25rem;
+            }
+            h1 {
+                font-size: 2rem;
+                font-weight: normal;
+            }
+            p {
+                font-size: 1rem;
+                margin: 0;
+            }
+            ul {
+                font-size: 1rem;
+                padding: 0;
+                margin: 0;
+            }
+            li {
+                margin: .74rem;
+                list-style: none;
+            }
+            a {
+                color: lightgoldenrodyellow;
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <section class="spread">
+
+            <section class="page">
+                <h1 class="card">Галантные Балуны</h1>
+                <p class="card">Бальная студия СПбГПУ имени Герцена</p>
+            </section>
+            
+            <section class="page">
+            </section>
+            
+            <section class="page">
+                <h1 class="card">Контакты</h1>
+                <p>
+                    <a class="card" href="https://ball.shik.me">https://ball.shik.me</a>
+                    <a class="card" href="https://vk.ru/ball_shik_me">VK:ball_shik_me</a>
+                </p>
+            </section>
+            
+        </section>
+        <section class="spread">
+            
+            <section class="page">
+                <h1 class="card">Бальные мифы</h1>
+                <ul>
+                    <li class="card">Мы не тренируемся вусмерть<br/>— мы танцуем для удовольствия.</li>
+                    <li class="card">Мы не выступаем с хореографией<br/>— мы импровизируем и общаемся через танец.</li>
+                    <li class="card">Мы не молимся по обряды<br/>— мы культивируем этикет и чувство такта.</li>
+                    <li class="card">Мы не реконструируем древние наряды<br/>— мы формируем чувство стиля.</li>
+                </ul>
+            </section>
+            
+            <section class="page">
+                <h1 class="card">Бальная культура</h1>
+
+                <ul>
+                    <li class="card"><b>Парные танцы.</b> Не сложные движения и смена партнёров помогает быстро преодолеть страх толпы и первого знакомства.</li>
+                    <li class="card"><b>Живая музыка.</b> Побуждает пускаться в пляс и приобщает к современной классике.</li>
+                    <li class="card"><b>Театральные сценки.</b> Погружают в атмосферу и рассказывают увлекательную историю.</li>
+                    <li class="card"><b>Мастер-классы.</b> Позволяют не только отдохнуть между танцами, но и получить новые навыки.</li>
+                    <li class="card"><b>Социальные игры.</b> Не только развлекают, но и помогают лучше узнать друг друга.</li>
+                    <li class="card"><b>Элегантнные наряды.</b> Показывают окружающим лучшую версию себя.</li>
+                    <li class="card"><b>Светский этикет.</b> Создаёт тёплую ламповую атмосферу и волшебное ощущение праздника.</b></li>
+                </ul>
+
+            </section>
+            
+            <section class="page">
+                <h1 class="card">Наши ценности</h1>
+                <ul>
+                    <li class="card">У нас нет места токсичности<br/>— мы дружим и поддерживаем друг друга.</li>
+                    <li class="card">Мы не используем низкую речь<br/>— мы вежливы, учтивы, тактичны и галантны.</li>
+                    <li class="card">Мы заботимся об окружающих больше, чем о себе<br/>— только так счастлим будет каждый.</li>
+                </ul>
+            </section>
+            
+        </section>
+    </body>
+</html>
